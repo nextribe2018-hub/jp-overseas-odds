@@ -48,7 +48,7 @@ for ft in features:
         if ev:
             o = next((o for o in ev["outcomes"] if kw.lower() in ((o.get("name_ja") or "") + " " + (o.get("name") or "")).lower()), None)
             if o: top = {"ev": ev["title_ja"], "name": o.get("name_ja") or o["name"], "prob": o["prob"], "prob_24h": o.get("prob_24h")}
-    data["features"].append({"slug": ft["slug"], "title_ja": ft["title_ja"], "title_en": ft["title_en"], "cat": ft["cat"], "lead": ft["lead"], "n": len(live), "top": top, "news_n": len(news_log.get("feature:" + ft["slug"], []))})
+    data["features"].append({"slug": ft["slug"], "title_ja": ft["title_ja"], "title_en": ft["title_en"], "cat": ft["cat"], "lead": ft["lead"], "n": len(live), "n_arch": len(evs) - len(live), "top": top, "news_n": len(news_log.get("feature:" + ft["slug"], []))})
 html = tpl.replace("__DATA__", payload_of(data)).replace("__GENERATED__", data["generated_at_jst"]).replace("__FIREBASE__", fb).replace("__BASE__", "./")
 os.makedirs(os.path.join(ROOT, "docs"), exist_ok=True)
 out = os.path.join(ROOT, "docs", "index.html")

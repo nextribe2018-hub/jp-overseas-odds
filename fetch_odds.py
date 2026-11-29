@@ -405,6 +405,7 @@ def main():
             archive[ev["key"]] = ev
         else:
             ev["status"] = "open"; still_open.append(ev)
+            archive.pop(ev["key"], None)   # 一度終了扱いになっても、取引が再開していればアーカイブから外す
     events = still_open
     json.dump(archive, open(arch_path, "w", encoding="utf-8"), ensure_ascii=False)
     print(f"[archive] {len(archive)} resolved markets kept")

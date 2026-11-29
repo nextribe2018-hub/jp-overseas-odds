@@ -4,68 +4,71 @@
   "title_ja": "日銀の利上げと円相場",
   "title_en": "Bank of Japan & the Yen",
   "cat": "economy",
-  "lead": "9月会合で25bpの利上げを終えた日銀。市場は10月29〜30日の会合での据え置きをほぼ織り込み、次の焦点は12月の追加利上げと、160円台を試した円相場・3%に迫る長期金利です。",
+  "lead": "9月の利上げ、10月の据え置きを経て、焦点は12月17〜18日の会合です。市場は25bpの追加利上げを約8割で織り込み、1月会合は据え置きが優勢。年末のドル円・日経平均・長期金利の着地をめぐるマーケットもあわせて追います。",
   "events": [
-   "polymarket:779132",
-   "kalshi:KXCBDECISIONJAPAN-26OCT29",
+   "polymarket:1045438",
    "kalshi:KXCBDECISIONJAPAN-26DEC17",
+   "polymarket:1280306",
+   "polymarket:1280548",
+   "polymarket:581100",
    "polymarket:199695",
    "polymarket:956751",
    "polymarket:580843",
    "polymarket:580965",
    "kalshi:KXNIKKEI-26DEC31",
+   "kalshi:KXJPNCPIYOY-26DEC17",
+   "kalshi:KXJPSGINFL-26DEC22",
    "polymarket:606453",
    "polymarket:606454",
+   "kalshi:KXGOVBAL-27APR20JP",
    "manifold:LyPEtt0RhI",
+   "polymarket:779132",
+   "kalshi:KXCBDECISIONJAPAN-26OCT29",
    "polymarket:606452",
    "kalshi:KXCBDECISIONJAPAN-26SEP17",
-   "polymarket:428185"
+   "polymarket:867163"
   ],
   "headline": [
    [
-    "polymarket:779132",
-    "据え置き"
-   ],
-   [
-    "kalshi:KXCBDECISIONJAPAN-26DEC17",
+    "polymarket:1045438",
     "25bp利上げ"
    ],
    [
-    "polymarket:580843",
-    "3.0%+"
+    "polymarket:1280306",
+    "据え置き"
    ],
    [
-    "polymarket:956751",
-    "12月31日"
+    "polymarket:581100",
+    "150〜160"
+   ],
+   [
+    "polymarket:580843",
+    "2.6-2.8"
    ]
   ],
   "news_q": [
-   "日銀 利上げ",
-   "植田総裁 会見",
-   "円相場 介入",
-   "長期金利 上昇",
-   "日経平均 見通し"
+   "日銀 12月 利上げ",
+   "植田総裁",
+   "円相場 ドル円",
+   "長期金利",
+   "日経平均 年末"
   ],
   "calendar": [
    {
-    "date": "2026-10-03",
-    "label": "日銀短観（9月調査）"
-   },
-   {
-    "date": "2026-10-23",
-    "label": "全国消費者物価指数（9月分）"
-   },
-   {
-    "date": "2026-10-29",
-    "label": "日銀 金融政策決定会合（10/29-30）・展望レポート"
-   },
-   {
-    "date": "2026-11-16",
-    "label": "7-9月期 GDP速報"
-   },
-   {
     "date": "2026-12-17",
     "label": "日銀 金融政策決定会合（12/17-18）"
+   },
+   {
+    "date": "2026-12-31",
+    "label": "年末の判定：ドル円・日経平均・10年債利回り"
+   },
+   {
+    "date": "2027-01-21",
+    "label": "日銀 金融政策決定会合（1/21-22）・展望レポート"
+   },
+   {
+    "date": "2027-03-17",
+    "label": "日銀 金融政策決定会合（3/17-18）"
    }
   ]
  },
@@ -74,35 +77,36 @@
   "title_ja": "高市政権の行方",
   "title_en": "The Takaichi Government",
   "cat": "politics",
-  "lead": "2026年2月の衆院選を経て続く高市政権。年内退陣・衆院解散・日中首脳会談・靖国参拝など、政権をめぐる賭けと関連ニュースをまとめました。",
+  "lead": "年内退陣の確率は1%台まで低下し、習近平主席との会談マーケットは11月に「実現」で確定しました。残る焦点は年内の衆院解散（1割強）と、次の衆院選でどの党が第1党になるか。政権をめぐる賭けと関連ニュースをまとめます。",
   "events": [
    "polymarket:382868",
    "polymarket:410828",
-   "polymarket:410971",
+   "kalshi:KXJAPANHOUSE-30FEB07",
    "polymarket:653446",
-   "polymarket:879998",
    "manifold:8Itt8y9NlZ",
    "manifold:UPNQQ9ZCEl",
    "manifold:ttEZlnuLLq",
    "manifold:c58P8028h2",
    "manifold:5dRtP9EA6U",
    "manifold:u22tIU5LEg",
+   "polymarket:410971",
+   "polymarket:879998",
    "polymarket:177522",
    "kalshi:KXOKINAWAGOV-26SEP13",
    "polymarket:839250"
   ],
   "headline": [
    [
-    "polymarket:382868",
-    "Takaichi"
-   ],
-   [
     "polymarket:410828",
     "parliament"
    ],
    [
-    "polymarket:410971",
-    "12月31日"
+    "polymarket:382868",
+    "Takaichi"
+   ],
+   [
+    "kalshi:KXJAPANHOUSE-30FEB07",
+    "自由民主党"
    ],
    [
     "manifold:UPNQQ9ZCEl",
@@ -113,227 +117,94 @@
    "高市首相",
    "高市政権 支持率",
    "衆院解散",
-   "日中首脳会談",
-   "自民党 総裁"
+   "自民党",
+   "補正予算 国会"
   ],
   "calendar": [
    {
-    "date": "2026-10-15",
-    "label": "臨時国会 召集（見込み）"
-   },
-   {
-    "date": "2026-10-25",
-    "label": "福島県知事選 投開票"
-   },
-   {
-    "date": "2026-11-03",
-    "label": "米中間選挙（対米関係の節目）"
-   },
-   {
-    "date": "2026-11-15",
-    "label": "APEC首脳会議（深圳）・日中首脳会談の可能性"
-   },
-   {
     "date": "2026-12-31",
-    "label": "年内退陣・解散マーケットの判定期限"
+    "label": "年内退陣・衆院解散マーケットの判定期限"
+   },
+   {
+    "date": "2027-09-30",
+    "label": "自民党総裁の任期満了（総裁選）"
+   },
+   {
+    "date": "2027-12-30",
+    "label": "靖国参拝マーケットの判定期限"
    }
   ]
  },
  {
-  "slug": "ohtani",
-  "title_ja": "大谷翔平とMLBポストシーズン",
-  "title_en": "Shohei Ohtani & the MLB Postseason",
-  "cat": "mlb",
-  "lead": "レギュラーシーズンは終了し、本塁打王・奪三振王などのタイトル争いは結果が確定しました。舞台はポストシーズンへ。ドジャースのワールドシリーズ連覇、大谷翔平のMVP・受賞タイトル、再登板をめぐるオッズを追います。",
+  "slug": "year-end-2026",
+  "title_ja": "年末に決着する賭け",
+  "title_en": "Settling at Year-End 2026",
+  "cat": "economy",
+  "lead": "12月31日で判定されるマーケットをまとめました。日経平均とドル円の終値、長期金利、高市首相の年内退陣と衆院解散、日中・台湾の軍事衝突、時価総額世界一の企業、最高性能のAIモデル、ビットコインの到達水準。年内最後の1か月でどこまで動くかを追います。",
   "events": [
-   "polymarket:215604",
-   "polymarket:956265",
-   "kalshi:KXMLBNLCSQUAL-26",
-   "kalshi:KXMLB-26",
-   "kalshi:KXMLBNLMVP-26",
-   "polymarket:215675",
-   "kalshi:KXMLBNLCY-26",
-   "kalshi:KXMLBAWARDCOMBO-26MVPCY",
-   "kalshi:KXMLBPITCH-26SOHTANI17",
-   "polymarket:215800",
-   "polymarket:400490",
-   "polymarket:660409",
-   "polymarket:660410",
-   "manifold:hcEAR6SsO0",
-   "manifold:tsgcSNlO9Z",
-   "polymarket:310676",
-   "polymarket:927443",
-   "polymarket:400847",
-   "polymarket:400880",
-   "polymarket:179312",
+   "polymarket:580965",
+   "polymarket:581100",
+   "polymarket:580843",
+   "kalshi:KXNIKKEI-26DEC31",
+   "polymarket:199695",
+   "polymarket:382868",
+   "polymarket:410828",
+   "polymarket:83798",
+   "polymarket:34044",
+   "polymarket:79230",
+   "polymarket:79041",
+   "polymarket:556382",
+   "polymarket:89502",
+   "polymarket:159954",
+   "polymarket:51456",
+   "polymarket:143443",
+   "polymarket:73130",
+   "manifold:LE92gUP2SZ",
+   "manifold:LyPEtt0RhI",
+   "polymarket:485574",
    "polymarket:715392"
   ],
   "headline": [
    [
-    "polymarket:179312",
-    "ドジャース"
+    "polymarket:580965",
+    "<55,000"
    ],
    [
-    "kalshi:KXMLBNLCSQUAL-26",
-    "ドジャース"
+    "polymarket:581100",
+    "150〜160"
    ],
    [
-    "polymarket:215604",
-    "大谷翔平"
+    "polymarket:79041",
+    "アップル"
    ],
    [
-    "kalshi:KXMLBPITCH-26SOHTANI17",
-    "Ohtani"
+    "polymarket:556382",
+    "Google"
    ]
   ],
   "news_q": [
-   "大谷翔平",
-   "ドジャース",
-   "山本由伸",
-   "佐々木朗希",
-   "MLB ポストシーズン"
+   "年末 株価 見通し",
+   "日経平均 大納会",
+   "ドル円 年末",
+   "2026年 10大ニュース",
+   "来年 経済見通し 2027"
   ],
   "calendar": [
    {
-    "date": "2026-09-29",
-    "label": "ワイルドカードシリーズ 開幕"
+    "date": "2026-12-09",
+    "label": "FOMC（12/9-10）"
    },
    {
-    "date": "2026-10-03",
-    "label": "ディビジョンシリーズ 開幕"
+    "date": "2026-12-17",
+    "label": "日銀 金融政策決定会合（12/17-18）"
    },
    {
-    "date": "2026-10-11",
-    "label": "リーグ優勝決定シリーズ 開幕"
+    "date": "2026-12-30",
+    "label": "大納会（東京市場の年内最終取引）"
    },
    {
-    "date": "2026-10-23",
-    "label": "ワールドシリーズ 第1戦"
-   },
-   {
-    "date": "2026-11-12",
-    "label": "サイ・ヤング賞 発表"
-   },
-   {
-    "date": "2026-11-13",
-    "label": "MVP 発表"
-   }
-  ]
- },
- {
-  "slug": "npb",
-  "title_ja": "プロ野球 優勝争いと日本シリーズ",
-  "title_en": "NPB Pennant Race & Japan Series",
-  "cat": "npb",
-  "lead": "レギュラーシーズンは大詰め。10月10日のクライマックスシリーズ開幕から日本シリーズ（10/24〜）まで、日本一のオッズと毎日の試合マーケット、球界ニュースを集めました。",
-  "events": [
-   "kalshi:KXNPB-26",
-   "polymarket:927512"
-  ],
-  "headline": [
-   [
-    "kalshi:KXNPB-26",
-    "ソフトバンク"
-   ],
-   [
-    "kalshi:KXNPB-26",
-    "阪神"
-   ],
-   [
-    "kalshi:KXNPB-26",
-    "日本ハム"
-   ],
-   [
-    "kalshi:KXNPB-26",
-    "中日"
-   ]
-  ],
-  "games": [
-   "プロ野球 NPB"
-  ],
-  "news_q": [
-   "プロ野球 優勝",
-   "クライマックスシリーズ",
-   "日本シリーズ",
-   "阪神タイガース",
-   "ソフトバンクホークス"
-  ],
-  "calendar": [
-   {
-    "date": "2026-10-04",
-    "label": "レギュラーシーズン 全日程終了（予定）"
-   },
-   {
-    "date": "2026-10-10",
-    "label": "クライマックスシリーズ ファーストステージ開幕"
-   },
-   {
-    "date": "2026-10-14",
-    "label": "クライマックスシリーズ ファイナルステージ開幕"
-   },
-   {
-    "date": "2026-10-24",
-    "label": "日本シリーズ 第1戦"
-   },
-   {
-    "date": "2026-11-01",
-    "label": "日本シリーズ 第7戦（予備日含む）"
-   }
-  ]
- },
- {
-  "slug": "sumo",
-  "title_ja": "大相撲 九月場所の総括と九州場所へ",
-  "title_en": "Grand Sumo · From September to Kyushu",
-  "cat": "sumo",
-  "lead": "九月場所は千秋楽（9/27）を終え、優勝マーケットは結果が確定しました。節目ごとのオッズと出来事を検証しつつ、11月の九州場所（福岡国際センター、11/8初日）に向けた新横綱・全勝優勝の可能性を追います。",
-  "events": [
-   "kalshi:KXSUMOWIN-26JGSSEP",
-   "manifold:LE92gUP2SZ",
-   "manifold:80cNs6AhpE",
-   "manifold:u22tIU5LEg"
-  ],
-  "headline": [
-   [
-    "kalshi:KXSUMOWIN-26JGSSEP",
-    "熱海富士"
-   ],
-   [
-    "kalshi:KXSUMOWIN-26JGSSEP",
-    "大の里"
-   ],
-   [
-    "kalshi:KXSUMOWIN-26JGSSEP",
-    "豊昇龍"
-   ],
-   [
-    "manifold:LE92gUP2SZ",
-    "YES"
-   ]
-  ],
-  "news_q": [
-   "大相撲 九月場所",
-   "大の里",
-   "豊昇龍",
-   "横綱 昇進",
-   "大相撲 優勝争い"
-  ],
-  "calendar": [
-   {
-    "date": "2026-09-30",
-    "label": "番付編成会議・横綱審議委員会"
-   },
-   {
-    "date": "2026-10-26",
-    "label": "九州場所 番付発表"
-   },
-   {
-    "date": "2026-11-08",
-    "label": "九州場所 初日"
-   },
-   {
-    "date": "2026-11-22",
-    "label": "九州場所 千秋楽"
+    "date": "2026-12-31",
+    "label": "年末判定のマーケットが一斉に締切"
    }
   ]
  },
@@ -342,16 +213,19 @@
   "title_ja": "日中関係と台湾有事",
   "title_en": "China, Japan & the Taiwan Strait",
   "cat": "geo",
-  "lead": "日中の軍事衝突、台湾侵攻・封鎖の確率を海外市場はどう見ているか。安全保障ニュースとあわせて追います。",
+  "lead": "年内の日中軍事衝突は2〜3%台、台湾侵攻は年内1%台・2027年末まででも1割弱と、市場は現状維持を強く織り込んでいます。日中首脳会談が実現した後の安全保障ニュースと、判定期限の近いマーケットを追います。",
   "events": [
    "polymarket:83798",
    "manifold:SRc6RhqANI",
-   "manifold:8d5hA5LIhq",
-   "polymarket:79230",
+   "polymarket:34044",
+   "polymarket:281145",
    "polymarket:330223",
+   "polymarket:79230",
    "polymarket:536282",
-   "polymarket:410971",
-   "manifold:c58P8028h2"
+   "polymarket:1450710",
+   "manifold:8d5hA5LIhq",
+   "manifold:c58P8028h2",
+   "polymarket:410971"
   ],
   "headline": [
    [
@@ -359,16 +233,16 @@
     "Japan"
    ],
    [
+    "polymarket:34044",
+    "2026"
+   ],
+   [
+    "polymarket:281145",
+    "2027"
+   ],
+   [
     "polymarket:79230",
     "Taiwan"
-   ],
-   [
-    "polymarket:330223",
-    "invade"
-   ],
-   [
-    "polymarket:536282",
-    "blockade"
    ]
   ],
   "news_q": [
@@ -376,83 +250,208 @@
    "台湾有事",
    "中国 軍事演習 台湾",
    "尖閣",
-   "日中首脳会談"
+   "台湾 統一地方選"
   ],
   "calendar": [
    {
-    "date": "2026-10-10",
-    "label": "台湾 国慶日（双十節）"
-   },
-   {
-    "date": "2026-11-15",
-    "label": "APEC首脳会議（深圳）"
-   },
-   {
-    "date": "2026-11-28",
-    "label": "台湾 統一地方選挙"
-   },
-   {
     "date": "2026-12-31",
     "label": "2026年内マーケットの判定期限"
+   },
+   {
+    "date": "2027-06-30",
+    "label": "台湾侵攻マーケット（6月末まで）の判定期限"
+   },
+   {
+    "date": "2027-12-31",
+    "label": "台湾侵攻マーケット（2027年末まで）の判定期限"
    }
   ]
  },
  {
   "slug": "us-midterms",
-  "title_ja": "米中間選挙とFRB",
-  "title_en": "US Midterms & the Fed",
+  "title_ja": "米国政治とFRB",
+  "title_en": "US Politics & the Fed",
   "cat": "politics",
-  "lead": "11月3日の米中間選挙と、FRBの金融政策。海外で最も資金が集まる政治・経済マーケットを、日本市場への影響とあわせて追います。",
+  "lead": "11月3日の中間選挙は「民主党が上下両院とも過半数」で確定しました（検証パネルあり）。次の焦点は12月9〜10日のFOMCで、市場は25bpの利上げを9割超で織り込んでいます。2028年大統領選の候補者レースもあわせて追います。",
   "events": [
-   "polymarket:32228",
+   "polymarket:770450",
+   "polymarket:770451",
+   "polymarket:159954",
    "polymarket:51456",
-   "polymarket:481717",
    "polymarket:31552",
    "polymarket:30829",
-   "polymarket:79041"
+   "polymarket:31875",
+   "polymarket:79041",
+   "polymarket:32228",
+   "polymarket:481717"
   ],
   "headline": [
    [
-    "polymarket:32228",
-    "民主党が上下両院"
+    "polymarket:770450",
+    "25bp利上げ"
    ],
    [
-    "polymarket:32228",
-    "上院＝共和党"
-   ],
-   [
-    "polymarket:51456",
-    "0回"
+    "polymarket:770451",
+    "25bp利上げ"
    ],
    [
     "polymarket:31552",
+    "オソフ"
+   ],
+   [
+    "polymarket:31875",
     "バンス"
    ]
   ],
   "news_q": [
-   "米中間選挙",
-   "FRB 利下げ",
-   "FOMC",
-   "トランプ 支持率",
-   "米国 雇用統計"
+   "FOMC 12月",
+   "FRB 利上げ",
+   "米議会 民主党",
+   "トランプ 政権",
+   "2028年 大統領選"
   ],
   "calendar": [
    {
-    "date": "2026-10-02",
-    "label": "米 雇用統計（9月分）"
+    "date": "2026-12-09",
+    "label": "FOMC（12/9-10）"
    },
    {
-    "date": "2026-10-27",
-    "label": "FOMC（10/27-28）"
+    "date": "2027-01-03",
+    "label": "新議会（第120議会）召集"
    },
    {
-    "date": "2026-11-03",
-    "label": "米中間選挙 投票日"
-   },
-   {
-    "date": "2026-12-08",
-    "label": "FOMC（12/8-9）"
+    "date": "2027-01-27",
+    "label": "FOMC（1/27-28）"
    }
   ]
+ },
+ {
+  "slug": "ohtani",
+  "title_ja": "大谷翔平とMLB：2026年の総括と2027年",
+  "title_en": "Shohei Ohtani & MLB · 2026 Review, 2027 Outlook",
+  "cat": "mlb",
+  "lead": "2026年のワールドシリーズはブルワーズが制し、ナ・リーグMVPはクロウ＝アームストロング、サイ・ヤング賞はミジオロウスキーで確定しました。各マーケットの節目オッズを検証しつつ、ドジャースが首位に立つ2027年ワールドシリーズのオッズを追います。",
+  "events": [
+   "kalshi:KXMLB-27",
+   "polymarket:1279759",
+   "polymarket:715392",
+   "manifold:kkKKl4vwqqxUq1Ic3Qf1",
+   "polymarket:179312",
+   "kalshi:KXMLB-26",
+   "polymarket:215604",
+   "kalshi:KXMLBNLMVP-26",
+   "polymarket:215675",
+   "kalshi:KXMLBNLCY-26",
+   "manifold:tsgcSNlO9Z",
+   "kalshi:KXMLBAWARDCOMBO-26MVPCY",
+   "polymarket:215800",
+   "polymarket:310676",
+   "polymarket:400490",
+   "polymarket:400880",
+   "polymarket:400847",
+   "kalshi:KXMLBPITCH-26SOHTANI17",
+   "manifold:hcEAR6SsO0",
+   "polymarket:927443",
+   "kalshi:KXMLBNLCSQUAL-26",
+   "polymarket:956265"
+  ],
+  "headline": [
+   [
+    "kalshi:KXMLB-27",
+    "ドジャース"
+   ],
+   [
+    "kalshi:KXMLB-27",
+    "ブルワーズ"
+   ],
+   [
+    "polymarket:1279759",
+    "ドジャース"
+   ],
+   [
+    "kalshi:KXMLB-27",
+    "ヤンキース"
+   ]
+  ],
+  "news_q": [
+   "大谷翔平",
+   "ドジャース 補強",
+   "山本由伸",
+   "MLB 移籍 日本人",
+   "ポスティング メジャー"
+  ],
+  "calendar": [
+   {
+    "date": "2027-11-01",
+    "label": "2027年ワールドシリーズ マーケットの判定期限"
+   }
+  ]
+ },
+ {
+  "slug": "sumo",
+  "title_ja": "大相撲 2026年の総括と初場所へ",
+  "title_en": "Grand Sumo · 2026 Review & the New Year Basho",
+  "cat": "sumo",
+  "lead": "2026年の本場所は九州場所で終了し、「年内に全勝優勝が出るか」は「出ない」で確定しました。年内の新横綱誕生も1%台まで低下しています。九月場所の優勝マーケットの検証とあわせ、1月の初場所に向けたニュースを追います。",
+  "events": [
+   "manifold:LE92gUP2SZ",
+   "manifold:u22tIU5LEg",
+   "kalshi:KXSUMOWIN-26JGSSEP",
+   "manifold:80cNs6AhpE"
+  ],
+  "headline": [
+   [
+    "manifold:LE92gUP2SZ",
+    "YES"
+   ],
+   [
+    "manifold:u22tIU5LEg",
+    "YES"
+   ]
+  ],
+  "news_q": [
+   "大相撲 初場所",
+   "大相撲 番付",
+   "大の里",
+   "豊昇龍",
+   "横綱 昇進"
+  ],
+  "calendar": [
+   {
+    "date": "2026-12-31",
+    "label": "新横綱・優勝杯授与マーケットの判定期限"
+   },
+   {
+    "date": "2027-01-10",
+    "label": "初場所 初日（両国国技館・予定）"
+   },
+   {
+    "date": "2027-01-24",
+    "label": "初場所 千秋楽（予定）"
+   }
+  ]
+ },
+ {
+  "slug": "npb",
+  "title_ja": "プロ野球 2026年の総括",
+  "title_en": "NPB 2026 · Season Review",
+  "cat": "npb",
+  "lead": "2026年の日本シリーズは福岡ソフトバンクホークスが制しました。開幕前から日本一決定までのオッズの推移、オッズを動かした出来事、AIの振り返りを検証パネルで確認できます。ストーブリーグのニュースもあわせて追います。",
+  "events": [
+   "kalshi:KXNPB-26",
+   "polymarket:927512"
+  ],
+  "headline": [],
+  "games": [
+   "プロ野球 NPB"
+  ],
+  "news_q": [
+   "プロ野球 契約更改",
+   "プロ野球 FA 移籍",
+   "ポスティング",
+   "ソフトバンクホークス 日本一",
+   "プロ野球 2027 開幕"
+  ],
+  "calendar": []
  }
 ]

@@ -656,7 +656,7 @@ if(FEV) ALL.push(FEV);
 function renderFeatureCards(){
   const fs=D.features||[]; if(!fs.length||FEAT) return;
   $('#features-sec').hidden=false;
-  $('#fgrid').innerHTML=fs.map(f=>`<a class="fcard" href="__BASE__f/${esc(f.slug)}/"><div class="ey">${esc(f.title_en)}</div><h3>${esc(f.title_ja)}</h3><p>${esc(f.lead)}</p>${f.top?`<div class="kv"><span class="n">${pct(f.top.prob)}</span><span class="l">${esc(f.top.name)} ${delta(f.top.prob,f.top.prob_24h)}<small>${esc(f.top.ev)}</small></span></div>`:''}<div class="ft">${f.n} markets · ${f.news_n} news · board →</div></a>`).join('');
+  $('#fgrid').innerHTML=fs.map(f=>`<a class="fcard" href="__BASE__f/${esc(f.slug)}/"><div class="ey">${esc(f.title_en)}</div><h3>${esc(f.title_ja)}</h3><p>${esc(f.lead)}</p>${f.top?`<div class="kv"><span class="n">${pct(f.top.prob)}</span><span class="l">${esc(f.top.name)} ${delta(f.top.prob,f.top.prob_24h)}<small>${esc(f.top.ev)}</small></span></div>`:''}<div class="ft">${f.n?f.n+' markets':'Review'}${f.n_arch?' · '+f.n_arch+' settled':''} · ${f.news_n} news · board →</div></a>`).join('');
 }
 function renderFeaturePage(){
   if(!FEAT) return;
@@ -665,7 +665,7 @@ function renderFeaturePage(){
   const today=new Date(NOW*1000).toLocaleDateString('sv-SE',{timeZone:'Asia/Tokyo'});
   const kpis=(FEAT.headline||[]).map(([k,kw])=>{ const ev=findEv(k); if(!ev) return ''; const o=ev.outcomes.find(x=>((x.name_ja||'')+' '+(x.name||'')).toLowerCase().includes(kw.toLowerCase())); if(!o) return ''; return `<div class="kpi"><div class="n">${pct(o.prob)}</div><div class="l">${esc(oname(o,ev))} ${delta(o.prob,o.prob_24h)}<small>${esc(ev.title_ja)}</small></div></div>`; }).join('');
   $('#fhero').innerHTML=`<section class="fhero"><div><a class="back" href="__BASE__">← Overseas Odds · 相場表トップ</a><div class="eyebrow" style="margin-top:22px">Feature · ${esc(FEAT.title_en)}</div><h1>${esc(FEAT.title_ja)}</h1><p class="lead">${esc(FEAT.lead)}</p><div class="kpis">${kpis}</div></div>
-    <div><ul class="cal"><h4>Calendar · 次の節目</h4>${(FEAT.calendar||[]).map(c=>`<li class="${c.date<today?'past':''}"><span class="d">${esc(c.date.slice(5).replace('-','/'))}</span><span>${esc(c.label)}</span></li>`).join('')}</ul></div></section>`;
+    <div><ul class="cal" ${(FEAT.calendar||[]).length?'':'hidden'}><h4>Calendar · 次の節目</h4>${(FEAT.calendar||[]).map(c=>`<li class="${c.date<today?'past':''}"><span class="d">${esc((c.date.slice(0,4)===today.slice(0,4)?c.date.slice(5):c.date.slice(2)).replace(/-/g,'/'))}</span><span>${esc(c.label)}</span></li>`).join('')}</ul></div></section>`;
   const b=FEAT.brief; const news=FEAT.news||[];
   $('#fbody').innerHTML=`<div class="fbody"><div>
       <div class="brief"><h4>Today's Briefing · AI</h4>${b?`<p>${esc(b.text)}</p><span class="note">Claude Opus 5 による自動生成（${fmtD(b.ts)} 時点のオッズと関連ニュースをもとに作成）・参考情報であり投資助言ではありません</span>`:`<p style="color:var(--ink-3)">ブリーフィングは次回の自動更新（毎朝）で生成されます。</p>`}</div>

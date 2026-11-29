@@ -1010,6 +1010,276 @@
    "scope": "global",
    "country": "US",
    "news_q": "ドジャース ポストシーズン"
+  },
+  {
+   "source": "polymarket",
+   "id": "1045438",
+   "cat": "economy",
+   "title_ja": "日銀 12月会合（12/17-18）の政策金利決定",
+   "news_q": "日銀 12月 利上げ",
+   "scope": "japan",
+   "country": "JP"
+  },
+  {
+   "source": "polymarket",
+   "id": "1280306",
+   "cat": "economy",
+   "title_ja": "日銀 2027年1月会合の政策金利決定",
+   "news_q": "日銀 1月会合 利上げ",
+   "scope": "japan",
+   "country": "JP"
+  },
+  {
+   "source": "polymarket",
+   "id": "1280548",
+   "cat": "economy",
+   "title_ja": "日銀 2027年3月会合の政策金利決定",
+   "news_q": "日銀 追加利上げ 2027",
+   "scope": "japan",
+   "country": "JP"
+  },
+  {
+   "source": "polymarket",
+   "id": "581100",
+   "cat": "economy",
+   "title_ja": "ドル円 2026年末の終値",
+   "news_q": "ドル円 年末 見通し",
+   "scope": "japan",
+   "country": "JP"
+  },
+  {
+   "source": "kalshi",
+   "id": "KXJPNCPIYOY-26DEC17",
+   "cat": "economy",
+   "title_ja": "日本の11月インフレ率（前年比）",
+   "news_q": "全国消費者物価指数 11月",
+   "scope": "japan",
+   "country": "JP",
+   "top": 6
+  },
+  {
+   "source": "kalshi",
+   "id": "KXJPSGINFL-26DEC22",
+   "cat": "economy",
+   "title_ja": "11月の日本のインフレ率はシンガポールを上回るか？",
+   "news_q": "日本 インフレ率",
+   "scope": "japan",
+   "country": "JP"
+  },
+  {
+   "source": "kalshi",
+   "id": "KXGOVBAL-27APR20JP",
+   "cat": "economy",
+   "title_ja": "日本の財政収支 2026年（対GDP比）",
+   "news_q": "財政収支 プライマリーバランス",
+   "scope": "japan",
+   "country": "JP",
+   "top": 6
+  },
+  {
+   "source": "kalshi",
+   "id": "KXJAPANHOUSE-30FEB07",
+   "cat": "politics",
+   "title_ja": "次の衆議院選挙で第1党になる政党",
+   "news_q": "次期衆院選 情勢",
+   "scope": "japan",
+   "country": "JP",
+   "top": 7
+  },
+  {
+   "source": "polymarket",
+   "id": "1450710",
+   "cat": "geo",
+   "title_ja": "米空母ジョージ・ワシントンの横須賀帰港はいつ？",
+   "news_q": "空母 ジョージ・ワシントン 横須賀",
+   "scope": "japan",
+   "country": "JP"
+  },
+  {
+   "source": "kalshi",
+   "id": "KXMLB-27",
+   "cat": "mlb",
+   "title_ja": "MLB 2027 ワールドシリーズ優勝（Kalshi）",
+   "news_q": "ドジャース 2027 補強",
+   "scope": "global",
+   "country": "US",
+   "top": 6
+  },
+  {
+   "source": "polymarket",
+   "id": "1279759",
+   "cat": "mlb",
+   "title_ja": "MLB 2027 ワールドシリーズ優勝",
+   "news_q": "MLB ストーブリーグ",
+   "scope": "global",
+   "country": "US",
+   "top": 6
+  },
+  {
+   "source": "polymarket",
+   "id": "770450",
+   "cat": "economy",
+   "title_ja": "FRB 12月FOMC（12/9-10）の政策金利決定",
+   "news_q": "FOMC 12月 利上げ",
+   "scope": "global",
+   "country": "US"
+  },
+  {
+   "source": "polymarket",
+   "id": "770451",
+   "cat": "economy",
+   "title_ja": "FRB 2027年1月FOMCの政策金利決定",
+   "news_q": "FOMC 1月",
+   "scope": "global",
+   "country": "US"
+  },
+  {
+   "source": "polymarket",
+   "id": "159954",
+   "cat": "economy",
+   "title_ja": "2026年末の米政策金利",
+   "news_q": "FRB 政策金利 年末",
+   "scope": "global",
+   "country": "US",
+   "top": 4
+  },
+  {
+   "source": "polymarket",
+   "id": "89502",
+   "cat": "economy",
+   "title_ja": "ビットコインは2026年中にどの水準に到達するか？",
+   "news_q": "ビットコイン 価格",
+   "scope": "global",
+   "country": "WORLD",
+   "top": 6
+  },
+  {
+   "source": "polymarket",
+   "id": "31875",
+   "cat": "politics",
+   "title_ja": "2028年 米共和党 大統領候補",
+   "news_q": "共和党 大統領候補 2028",
+   "scope": "global",
+   "country": "US",
+   "top": 5
+  },
+  {
+   "source": "polymarket",
+   "id": "73223",
+   "cat": "politics",
+   "title_ja": "メルツ独首相の退陣はいつ？",
+   "news_q": "メルツ首相 ドイツ 政権",
+   "scope": "global",
+   "country": "EU",
+   "top": 3
+  },
+  {
+   "source": "polymarket",
+   "id": "143443",
+   "cat": "geo",
+   "title_ja": "2026年末時点のベネズエラの指導者",
+   "news_q": "ベネズエラ マドゥロ",
+   "scope": "global",
+   "country": "WORLD",
+   "top": 3
+  },
+  {
+   "source": "polymarket",
+   "id": "699735",
+   "cat": "geo",
+   "title_ja": "米国がイラン封鎖の終了を発表する時期",
+   "news_q": "イラン 封鎖 米国",
+   "scope": "global",
+   "country": "IR",
+   "top": 4
+  },
+  {
+   "source": "polymarket",
+   "id": "794064",
+   "cat": "geo",
+   "title_ja": "米イランのホルムズ海峡合意はいつ？",
+   "news_q": "ホルムズ海峡 合意",
+   "scope": "global",
+   "country": "IR",
+   "top": 3
+  },
+  {
+   "source": "polymarket",
+   "id": "34044",
+   "cat": "geo",
+   "title_ja": "【関連】中国は2026年末までに台湾へ侵攻するか？",
+   "news_q": "台湾有事",
+   "scope": "global",
+   "country": "CN"
+  },
+  {
+   "source": "polymarket",
+   "id": "281145",
+   "cat": "geo",
+   "title_ja": "【関連】中国は2027年末までに台湾へ侵攻するか？",
+   "news_q": "台湾 侵攻 2027",
+   "scope": "global",
+   "country": "CN"
+  },
+  {
+   "source": "polymarket",
+   "id": "478277",
+   "cat": "sports",
+   "title_ja": "NBA 2026-27 優勝",
+   "news_q": "NBA 優勝候補",
+   "scope": "global",
+   "country": "US",
+   "top": 6
+  },
+  {
+   "source": "polymarket",
+   "id": "659671",
+   "cat": "sports",
+   "title_ja": "UEFAチャンピオンズリーグ 2026-27 優勝",
+   "news_q": "チャンピオンズリーグ 優勝候補",
+   "scope": "global",
+   "country": "EU",
+   "top": 6
+  },
+  {
+   "source": "polymarket",
+   "id": "315364",
+   "cat": "sports",
+   "title_ja": "NFL 2026シーズン MVP",
+   "news_q": "NFL MVP",
+   "scope": "global",
+   "country": "US",
+   "top": 4
+  },
+  {
+   "source": "polymarket",
+   "id": "759150",
+   "cat": "culture",
+   "title_ja": "アカデミー賞 2027 作品賞",
+   "news_q": "アカデミー賞 作品賞 2027",
+   "scope": "global",
+   "country": "US",
+   "top": 5
+  },
+  {
+   "source": "polymarket",
+   "id": "556382",
+   "cat": "culture",
+   "title_ja": "2026年末時点で最高性能のAIモデルを持つ企業",
+   "news_q": "AI モデル 性能 Gemini Claude",
+   "scope": "global",
+   "country": "US",
+   "top": 4
+  },
+  {
+   "source": "polymarket",
+   "id": "68543",
+   "cat": "culture",
+   "title_ja": "OpenAI の上場（IPO）はいつ？",
+   "news_q": "OpenAI IPO",
+   "scope": "global",
+   "country": "US",
+   "top": 3
   }
  ],
  "game_series": [
@@ -1077,6 +1347,10 @@
   "IR": {
    "ja": "イラン・中東",
    "en": "Iran & Middle East"
+  },
+  "EU": {
+   "ja": "欧州",
+   "en": "Europe"
   },
   "WORLD": {
    "ja": "国際・世界",
